@@ -1,0 +1,18 @@
+{
+  "files.associations": {
+    "sstream": "cpp",
+    "regex": "cpp",
+    "chrono": "cpp",
+    "random": "cpp",
+    "limits": "cpp",
+    "valarray": "cpp",
+    "*.tcc": "cpp",
+    "deque": "cpp",
+    "forward_list": "cpp",
+    "list": "cpp",
+    "string": "cpp",
+    "vector": "cpp",
+    "system_error": "cpp",
+    "array": "cpp"
+  }
+}
